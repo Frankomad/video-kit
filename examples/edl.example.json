@@ -1,0 +1,14 @@
+{
+  "crop": "scale=1920:1080:flags=lanczos,setsar=1,fps=30",
+  "first_pre_roll": 0.3,
+  "segments": [
+    {"start": 10.0, "end": 25.0, "chapter": "Introduction"},
+    {"start": 40.0, "end": 90.0, "mid_chapter": {"at": 60.0, "title": "Part one"}},
+    {"start": 120.0, "end": 180.0, "chapter": "Part two"},
+    {"start": 240.0, "end": 270.0, "chapter": "A slide from earlier", "video_from": 200.0},
+    {"start": 300.0, "end": 330.0},
+    {"start": 400.0, "end": 430.0, "mid_chapter": {"at": 410.0, "title": "Details"}, "cut_out": 431.0},
+    {"start": 500.0, "end": 560.0, "cut_in": 499.5},
+    {"start": 600.0, "end": 640.0, "chapter": "Next steps"}
+  ]
+}

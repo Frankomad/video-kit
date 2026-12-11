@@ -1,0 +1,12 @@
+{
+  "fps": 30,
+  "style": "midnight",
+  "audio": "voice.mp3",
+  "captions": true,
+  "scenes": [
+    {"type": "title", "props": {"kicker": "Video kit", "title": "From text to video, locally"}, "endMs": 3500},
+    {"type": "bullets", "props": {"title": "What the kit does", "items": ["Transcribe any recording with word timings", "Voice a script and caption it", "Cut long recordings into tight videos"]}, "startMs": 3500, "endMs": 9000},
+    {"type": "bignumber", "props": {"value": 3, "suffix": " tools", "label": "Whisper, ffmpeg and a renderer", "source": "All run on your own machine"}, "startMs": 9000},
+    {"type": "quote", "props": {"quote": "Nothing leaves the machine unless you ask it to.", "author": "video-kit"}}
+  ]
+}

@@ -1,0 +1,14 @@
+# brew bundle --file bootstrap/Brewfile --no-upgrade
+
+brew "ffmpeg@7"   # full build: drawtext, libass subtitles, loudnorm, xfade, rubberband. The plain "ffmpeg"
+                  # formula is a slim build without freetype and libass, so titles and burn-in fail with it.
+                  # ffmpeg@7 is keg-only; vk finds it on its own (/opt/homebrew/opt/ffmpeg@7/bin).
+brew "yt-dlp"     # vk fetch, URLs in vk transcribe
+brew "uv"         # Python envs; runs the Whisper engines without setup
+brew "node"       # HyperFrames (Node 22+) and Remotion
+brew "jq"
+
+# Optional
+# cask "blender"       # 3D scenes rendered from Python scripts
+# brew "whisper-cpp"   # HyperFrames' own `hyperframes transcribe`
+# brew "rubberband"    # pitch and formant shifts

@@ -1,0 +1,24 @@
+{
+  "name": "remotion-scenes",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Remotion compositions (Main 16:9, Vertical 9:16) driven by a scene.json: titles, numbers, charts, quotes, timelines, images, clips and word-timed captions",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render": "./render.sh"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.529",
+    "@remotion/google-fonts": "4.0.529",
+    "@remotion/media-parser": "4.0.529",
+    "@remotion/media-utils": "4.0.529",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.529"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}
